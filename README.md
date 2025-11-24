@@ -14,7 +14,7 @@
 1. **Clone the repository:**
 
     ```bash
-    git clone https://github.com/eng-abdelrahman-sharaf/Social-Media-APP
+    git clone https://github.com/eng-abdelrahman-sharaf/connect-hub
     cd SocialMediaApp
 
     ```
